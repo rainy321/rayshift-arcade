@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#070f20">
+  <title>RayShift · Optical Arcade</title>
+  <link rel="icon" href="data:,"><link rel="stylesheet" href="ui.css">
+</head>
+<body>
+<main>
+ <header>
+  <div class="title">
+   <svg viewBox="0 0 56 48" aria-hidden="true"><path d="M6 39L26 7h21L26 39H6Z" fill="none" stroke="#6afbd0" stroke-width="5" stroke-linejoin="round"/><path d="M6 39L34 23l14 16" stroke="#ecf9ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="34" cy="23" r="4" fill="#ffbf52"/></svg>
+   <h1>RAY<span>SHIFT</span></h1><i id="mode">OPTICAL ARCADE</i>
+  </div>
+  <nav>
+   <button id="help" aria-label="How to play">?</button>
+   <button id="lang" lang="zh-CN">中文</button>
+   <button id="scores">Top runs</button>
+  </nav>
+ </header>
+ <section id="game">
+  <canvas id="field" width="1152" height="612" role="img" aria-label="A spinning mirror steers a beam toward a golden ring."></canvas>
+  <div class="controls">
+   <div class="badge"><span id="bestTitle">TODAY'S BEST</span><b id="best">0000</b></div>
+   <button class="primary" id="fire"><span id="action">Start run</span><kbd id="shortcut">SPACE</kbd></button>
+   <button id="pause" disabled>Pause</button>
+  </div>
+  <div id="live" role="status" class="visually-hidden"></div>
+ </section>
+ <section id="board" hidden>
+  <div class="row"><h2 id="boardTitle">Today's top runs</h2><span id="count"></span></div>
+  <table><thead><tr id="labels"></tr></thead><tbody id="rows"></tbody></table>
+  <p id="empty"></p>
+  <div class="row foot"><span id="boardType"></span><button id="back">Back to play</button></div>
+ </section>
+ <footer><span id="footL">12 SHOTS &nbsp; / &nbsp; ABOUT 30 SEC</span><span id="footR">LOCAL PLAY</span></footer>
+</main>
+<dialog id="guide">
+ <h2 id="guideTitle">How to play</h2>
+ <p id="guide1"></p><p id="guide2"></p><p id="guide3"></p>
+ <button class="primary" id="guideClose">Got it</button>
+</dialog>
+<script src="course.js"></script>
+<script src="engine.js"></script>
+<script src="draw.js"></script>
+<script src="app.js"></script>
+</body></html>

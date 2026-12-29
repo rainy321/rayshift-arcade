@@ -1,0 +1,29 @@
+{
+  "first": {
+    "PyInterpreterInspection": 2,
+    "PyMethodMayBeStaticInspection": 1,
+    "PyPep8NamingInspection": 2,
+    "PyUnusedLocalInspection": 2,
+    "SpellCheckingInspection": 2
+  },
+  "second": {
+    "PyPep8NamingInspection": 2,
+    "PyTypeCheckerInspection": 8,
+    "PyUnresolvedReferencesInspection": 37,
+    "SpellCheckingInspection": 6
+  },
+  "tuned": {
+    "PyPep8NamingInspection": 2,
+    "PyUnresolvedReferencesInspection": 17,
+    "SpellCheckingInspection": 6
+  },
+  "kiosk": {
+    "Annotator": 1,
+    "PyPep8NamingInspection": 2,
+    "SpellCheckingInspection": 6
+  },
+  "final": {
+    "PyPep8NamingInspection": 2,
+    "SpellCheckingInspection": 6
+  }
+}

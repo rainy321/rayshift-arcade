@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.sqlite*
+*.env
+.venv/
+node_modules/
+**/.idea/workspace.xml
+**/.idea/shelf/
+**/.idea/misc.xml
+checks/*
+!checks/ide-issues.json
+!checks/replay.json
+entry/
