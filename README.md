@@ -1,6 +1,6 @@
 # RayShift
 
-[Play now](https://rainy321.github.io/rayshift-arcade/) · [Download the offline game](https://raw.githubusercontent.com/rainy321/rayshift-arcade/main/docs/index.html) · [How the game was built](TOOLING.md) · [MIT license](LICENSE)
+[Play now](https://rainy321.github.io/rayshift-arcade/) · [Watch a 47-second demo](https://youtu.be/EBMsAk0qMY8) · [Download the offline game](https://raw.githubusercontent.com/rainy321/rayshift-arcade/main/docs/index.html) · [How the game was built](TOOLING.md) · [MIT license](LICENSE)
 
 ![A rotating green mirror steers a beam toward a gold receiver.](docs/playfield.png)
 
